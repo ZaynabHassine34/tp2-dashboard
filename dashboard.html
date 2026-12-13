@@ -8,7 +8,114 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
     <script src="js/dashboard.js" defer></script>
 </head>
-<body>
-    
+<body class="dashboard">
+    <header class="dashboard__header">
+        <h1>Suivi des étudiants</h1>
+        <a href="login.html">Déconnexion</a>
+    </header>
+    <nav class="dashboard__nav">
+        <a href="dashboard.html">Tableau de bord</a>
+        <a href="#statistiques">Statistiques</a>
+        <a href="#graphiques">Graphiques</a>
+        <a href="#inscriptions">Inscriptions</a>
+    </nav>
+    <main class="dashboard__main">
+        <section id="statistiques" class="dashboard__section">
+            <h2>Vue générale</h2>
+            <div class="dashboard__stats">
+                <article class="dashboard__stat-card">
+                    <h3>Etudiants</h3>
+                    <p>124</p>
+                    <p>Nombre total d'étudiants</p>
+                </article>
+                <article class="dashboard__stat-card">
+                    <h3>Présence</h3>
+                    <p>92%</p>
+                    <p>Taux de présence</p>
+                </article>
+                <article class="dashboard__stat-card">
+                    <h3>Moyenne</h3>
+                    <p>13,4</p>
+                    <p>Moyenne générale</p>
+                </article>
+                <article class="dashboard__stat-card">
+                    <h3>TP rendus</h3>
+                    <p>87%</p>
+                    <p>Taux de travaux rendus</p>
+                </article>
+            </div>
+        </section>
+        <section id="graphiques" class="dashboard__section">
+            <h2>Statistiques graphiques</h2>
+            <div class="dashboard__charts">
+                <article class="dashboard__chart-card">
+                    <h3>Inscriptions par mois</h3>
+                    <div class="dashboard__chart">
+                        <canvas id="graph-inscriptions"></canvas>
+                    </div>
+                </article>
+                <article class="dashboard__chart-card">
+                    <h3>Repartition par filiere</h3>
+                    <div class="dashboard__chart">
+                        <canvas id="graph-filieres"></canvas>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="inscriptions" class="dashboard__section">
+            <h2>Les 5 dernières inscriptions</h2>
+            <div class="dashboard__table">
+                <table>
+                    <caption>Liste des 5 dernières inscriptions des étudiants</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Nom</th>
+                            <th scope="col">Prénom</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Filière</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Hassine</td>
+                            <td>Zaynab</td>
+                            <td>zaynab@email.com</td>
+                            <td>DMN</td>
+                            <td>01/12/2026</td>
+                        </tr>
+                        <tr>
+                            <td>Benali</td>
+                            <td>Sarah</td>
+                            <td>sarah@email.com</td>
+                            <td>GIE</td>
+                            <td>02/12/2026</td>
+                        </tr>
+                        <tr>
+                            <td>Alaoui</td>
+                            <td>Mohammed</td>
+                            <td>mohammed@email.com</td>
+                            <td>GRS</td>
+                            <td>03/12/2026</td>
+                        </tr>
+                        <tr>
+                            <td>Idrissi</td>
+                            <td>Salma</td>
+                            <td>salma@email.com</td>
+                            <td>DMN</td>
+                            <td>04/12/2026</td>
+                        </tr>
+                        <tr>
+                            <td>Chraibi</td>
+                            <td>Amina</td>
+                            <td>amina@email.com</td>
+                            <td>GIE</td>
+                            <td>05/12/2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

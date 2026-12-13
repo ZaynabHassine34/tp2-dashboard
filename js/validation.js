@@ -1,7 +1,7 @@
 function verifier(champ, messsage) {
-    document.querySelector(`#err-${champ.id}`).textContent = message;
-    champ.setAttribute("aria-invalid", message ? "true" : "false");
-    return message === "";
+    document.querySelector(`#err-${champ.id}`).textContent = messsage;
+    champ.setAttribute("aria-invalid", messsage ? "true" : "false");
+    return messsage === "";
 }
 function emailValide(email) {
     const expression = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -49,7 +49,7 @@ const formulaireInscription = document.querySelector("#inscription");
 if (formulaireInscription) {
     formulaireInscription.addEventListener("submit", function(e) {
         e.preventDefault();
-        const nom = document.querySelector("#nom");
+        const nom = document.querySelector("#name");
         const email = document.querySelector("#email");
         const password = document.querySelector("#password");
         const confirmation = document.querySelector("#confirmation");
